@@ -1,0 +1,32 @@
+
+// SCREEN TYPE
+
+package game.ui;
+
+public enum ScreenType
+{
+    DEBUG_GENERATE,
+    EXIT,
+    STAY,
+    MAIN,
+    OPTIONS,
+    HUB,
+    CHARACTER,
+    EQUIPMENT,
+    EQUIPPABLE_LIST,
+    EQUIPPABLE_ITEM,
+    EQUIPPED_ITEM,
+    INVENTORY,
+    INVENTORY_LIST,
+    INVENTORY_ITEM,
+    STASH,
+    DEPOSIT,
+    DEPOSIT_LIST,
+    DEPOSIT_ITEM,
+    WITHDRAW,
+    WITHDRAW_ITEM_LIST,
+    WITHDRAW_ITEM,
+    SHOP,
+    BUY,
+    SELL
+}
